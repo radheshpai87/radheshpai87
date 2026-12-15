@@ -14,15 +14,23 @@
 
 ## 💫 About me
 
-```ts
-const radhesh = {
-  building:  "tandemrun: orchestrating teams of coding agents",
-  exploring: ["multi-agent systems", "3D geospatial web", "DevOps: Docker, K8s, CI/CD"],
-  contributing: "open source (Mathesar, Omarchy plugins)",
-  askMeAbout: ["C++", "Python", "Java", "TypeScript"],
-  offDuty:   "binge-watching documentaries, solving the Rubik's cube 🧩",
-};
-```
+<table>
+<tr><td width="50%">
+
+🔭 **Building** &nbsp;[tandemrun](https://github.com/radheshpai87/tandemrun), a team of coding agents behind one prompt
+
+🌱 **Exploring** &nbsp;multi-agent systems, 3D geospatial web, Docker, Kubernetes and CI/CD
+
+</td><td width="50%">
+
+👯 **Contributing** &nbsp;open source, including [Mathesar](https://github.com/mathesar-foundation/mathesar) and Omarchy plugins
+
+💬 **Ask me about** &nbsp;C++, Python, Java, TypeScript
+
+⚡ **Off duty** &nbsp;binge-watching documentaries and solving the Rubik's cube 🧩
+
+</td></tr>
+</table>
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""></div>
 
