@@ -1,24 +1,12 @@
 <div align="center">
 
-<img src="assets/hero-neofetch-v2.svg" alt="Radhesh Pai" width="100%">
+<img src="assets/hero-neofetch-v3.svg" alt="Radhesh Pai" width="100%">
 
 [![Portfolio](https://img.shields.io/badge/portfolio-radz.is--a.dev-24292f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://radz.is-a.dev/)
 ![Location](https://img.shields.io/badge/Mangalore-India-24292f?style=for-the-badge&logo=googlemaps&logoColor=white)
 [![Repos](https://img.shields.io/badge/GitHub-repositories-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/radheshpai87?tab=repositories)
 
 </div>
-
-## About
-
-```ts
-const radhesh = {
-  building:     "tandemrun, a team of coding agents behind one prompt",
-  exploring:    ["multi-agent systems", "3D geospatial web", "Docker, Kubernetes, CI/CD"],
-  contributing: ["Mathesar", "Omarchy plugins"],
-  askMeAbout:   ["C++", "Python", "Java", "TypeScript"],
-  offDuty:      "documentaries and the Rubik's cube",
-};
-```
 
 <img src="assets/divider.svg" width="100%" alt="">
 
