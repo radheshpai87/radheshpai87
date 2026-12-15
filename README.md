@@ -2,9 +2,9 @@
 
 <img src="assets/hero.svg" alt="Radhesh Pai" width="100%">
 
-[![Portfolio](https://img.shields.io/badge/portfolio-radz.is--a.dev-24292f?style=flat-square&logo=googlechrome&logoColor=white)](https://radz.is-a.dev/)
-![Location](https://img.shields.io/badge/Mangalore-India-24292f?style=flat-square&logo=googlemaps&logoColor=white)
-[![Repos](https://img.shields.io/badge/GitHub-repositories-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/radheshpai87?tab=repositories)
+[![Portfolio](https://img.shields.io/badge/portfolio-radz.is--a.dev-24292f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://radz.is-a.dev/)
+![Location](https://img.shields.io/badge/Mangalore-India-24292f?style=for-the-badge&logo=googlemaps&logoColor=white)
+[![Repos](https://img.shields.io/badge/GitHub-repositories-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/radheshpai87?tab=repositories)
 
 </div>
 
@@ -63,7 +63,10 @@ const radhesh = {
 
 <div align="center">
 
-![C++](https://img.shields.io/badge/C++-24292f?style=flat-square&logo=cplusplus&logoColor=white) ![C](https://img.shields.io/badge/C-24292f?style=flat-square&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-24292f?style=flat-square&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-24292f?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-24292f?style=flat-square&logo=javascript&logoColor=white) ![React](https://img.shields.io/badge/React-24292f?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-24292f?style=flat-square&logo=nextdotjs&logoColor=white) ![Svelte](https://img.shields.io/badge/Svelte-24292f?style=flat-square&logo=svelte&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-24292f?style=flat-square&logo=tailwindcss&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-24292f?style=flat-square&logo=threedotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-24292f?style=flat-square&logo=nodedotjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-24292f?style=flat-square&logo=fastapi&logoColor=white) ![Express](https://img.shields.io/badge/Express-24292f?style=flat-square&logo=express&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292f?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-24292f?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-24292f?style=flat-square&logo=mysql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-24292f?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-24292f?style=flat-square&logo=kubernetes&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-24292f?style=flat-square&logo=amazonaws&logoColor=white) ![Git](https://img.shields.io/badge/Git-24292f?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-24292f?style=flat-square&logo=githubactions&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-24292f?style=flat-square&logo=arduino&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next.js](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Svelte](https://img.shields.io/badge/svelte-%23FF3E00.svg?style=for-the-badge&logo=svelte&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Three.js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white)
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
 
 </div>
 
@@ -71,8 +74,8 @@ const radhesh = {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=radheshpai87&hide_border=true&include_all_commits=true&count_private=true&bg_color=00000000&title_color=808080&text_color=808080&icon_color=808080" alt="stats">
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=radheshpai87&layout=compact&hide_border=true&bg_color=00000000&title_color=808080&text_color=808080" alt="top languages">
+<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=radheshpai87&include_all_commits=true&count_private=true&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="stats">
+<img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=radheshpai87&layout=compact&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="top languages">
 
 <br>
 
