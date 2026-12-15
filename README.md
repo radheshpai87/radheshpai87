@@ -70,6 +70,9 @@
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-<sub>Got an idea or want to collaborate? <a href="mailto:radheshpaiwork@gmail.com">Say hi</a>.</sub>
+<h3>Got an idea or want to collaborate?</h3>
+
+<a href="mailto:radheshpaiwork@gmail.com"><img src="https://img.shields.io/badge/Say%20hi-radheshpaiwork%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Say hi"></a>
+<a href="https://www.linkedin.com/in/radheshpai"><img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 
 </div>
