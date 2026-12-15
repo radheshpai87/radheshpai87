@@ -63,8 +63,10 @@
 
 <div align="center">
 
-<img height="200" src="assets/stats-v1.svg" alt="GitHub stats">
+<img height="200" src="assets/stats-v3.svg" alt="GitHub stats">
 <img height="200" src="assets/langs-v2.svg" alt="top languages">
+
+<img src="assets/contrib-v1.svg" width="980" alt="Open source contributions">
 
 <br>
 
