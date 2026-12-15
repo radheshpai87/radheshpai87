@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-neofetch-v10.svg" alt="Radhesh Pai" width="100%">
+<img src="assets/hero-neofetch-v11.svg" alt="Radhesh Pai" width="100%">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-radz.is--a.dev-24292f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://radz.is-a.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-radheshpai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/radheshpai)
@@ -63,8 +63,8 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=radheshpai87&include_all_commits=true&count_private=true&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="stats">
-<img height="170" src="assets/langs-v2.svg" alt="top languages">
+<img height="200" src="assets/stats-v1.svg" alt="GitHub stats">
+<img height="200" src="assets/langs-v2.svg" alt="top languages">
 
 <br>
 
