@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Radhesh Pai" width="100%">
+<img src="assets/hero-neofetch.svg" alt="Radhesh Pai" width="100%">
 
 [![Portfolio](https://img.shields.io/badge/portfolio-radz.is--a.dev-24292f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://radz.is-a.dev/)
 ![Location](https://img.shields.io/badge/Mangalore-India-24292f?style=for-the-badge&logo=googlemaps&logoColor=white)
@@ -26,16 +26,16 @@ const radhesh = {
 
 <table>
 <tr>
-<td><a href="https://github.com/radheshpai87/tandemrun"><img src="assets/c-tandemrun.svg" alt="tandemrun"></a></td>
-<td><a href="https://naksha.radhesh.me"><img src="assets/c-naksha.svg" alt="Naksha, Bengaluru 3D digital twin"></a></td>
+<td><a href="https://github.com/radheshpai87/tandemrun"><img src="assets/c-tandemrun-v2.svg" alt="tandemrun"></a></td>
+<td><a href="https://naksha.radhesh.me"><img src="assets/c-naksha-v2.svg" alt="Naksha, Bengaluru 3D digital twin"></a></td>
 </tr>
 <tr>
-<td><a href="https://nlp.radhesh.me/"><img src="assets/c-nlp.svg" alt="nlp-query-engine"></a></td>
-<td><a href="https://checkdk.app/"><img src="assets/c-checkdk.svg" alt="checkDK"></a></td>
+<td><a href="https://nlp.radhesh.me/"><img src="assets/c-nlp-v2.svg" alt="nlp-query-engine"></a></td>
+<td><a href="https://checkdk.app/"><img src="assets/c-checkdk-v2.svg" alt="checkDK"></a></td>
 </tr>
 <tr>
-<td><a href="https://saas.radhesh.me"><img src="assets/c-novadesk.svg" alt="Nova Desk"></a></td>
-<td><a href="https://github.com/radheshpai87/autoaudit"><img src="assets/c-autoaudit.svg" alt="autoaudit"></a></td>
+<td><a href="https://saas.radhesh.me"><img src="assets/c-novadesk-v2.svg" alt="Nova Desk"></a></td>
+<td><a href="https://github.com/radheshpai87/autoaudit"><img src="assets/c-autoaudit-v2.svg" alt="autoaudit"></a></td>
 </tr>
 </table>
 
@@ -75,7 +75,7 @@ const radhesh = {
 <div align="center">
 
 <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=radheshpai87&include_all_commits=true&count_private=true&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="stats">
-<img height="170" src="assets/langs.svg" alt="top languages">
+<img height="170" src="assets/langs-v2.svg" alt="top languages">
 
 <br>
 
