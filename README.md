@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-neofetch-v12.svg" alt="Radhesh Pai" width="100%">
+<img src="assets/hero-neofetch-v13.svg" alt="Radhesh Pai" width="100%">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-radz.is--a.dev-24292f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://radz.is-a.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-radheshpai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/radheshpai)
@@ -59,22 +59,12 @@
 
 </div>
 
-## Stats
-
 <div align="center">
-
-<img height="200" src="assets/stats-v3.svg" alt="GitHub stats">
-<img height="200" src="assets/langs-v2.svg" alt="top languages">
-
-<img src="assets/contrib-v1.svg" width="980" alt="Open source contributions">
-
-<br>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-<h3>Got an idea or want to collaborate?</h3>
+<h3>Got an idea or want to collaborate? <a href="mailto:radheshpaiwork@gmail.com">Say hi</a></h3>
 
-<a href="mailto:radheshpaiwork@gmail.com"><img src="https://img.shields.io/badge/Say%20hi-radheshpaiwork%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Say hi"></a>
-<a href="https://www.linkedin.com/in/radheshpai"><img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<p>© 2026 Radhesh Pai. All rights reserved.</p>
 
 </div>
