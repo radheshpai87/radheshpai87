@@ -75,7 +75,7 @@ const radhesh = {
 <div align="center">
 
 <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=radheshpai87&include_all_commits=true&count_private=true&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="stats">
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=radheshpai87&layout=compact&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="top languages">
+<img height="170" src="assets/langs.svg" alt="top languages">
 
 <br>
 
