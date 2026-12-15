@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-neofetch-v8.svg" alt="Radhesh Pai" width="100%">
+<img src="assets/hero-neofetch-v9.svg" alt="Radhesh Pai" width="100%">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-radz.is--a.dev-24292f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://radz.is-a.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-radheshpai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/radheshpai)
