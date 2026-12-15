@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 170" width="480" height="170"><style>
+    .bd{fill:none;stroke:#a78bfa;stroke-width:2;stroke-dasharray:2 7;stroke-linecap:round;animation:m 1.2s linear infinite}
+    @keyframes m{to{stroke-dashoffset:-9}}
+    .n{font:700 22px 'JetBrains Mono',ui-monospace,monospace;fill:#f1f3ff}
+    .d{font:400 13.5px 'JetBrains Mono',ui-monospace,monospace;fill:#9aa4ce}
+    .t{font:600 12px 'JetBrains Mono',ui-monospace,monospace;fill:#a78bfa}
+    .dot{fill:#a78bfa;animation:b 1.6s ease-in-out infinite} @keyframes b{50%{opacity:.2}}
+    </style><rect width="480" height="170" rx="14" fill="#0d1020"/><rect class="bd" x="6" y="6" width="468" height="158" rx="10"/><circle class="dot" cx="30" cy="38" r="5"/><text class="n" x="46" y="45">nlp-query-engine</text><text class="d" x="28" y="78">Ask Postgres, MongoDB &amp; Elasticsearch</text><text class="d" x="28" y="100">in plain English. Asks you first when</text><text class="d" x="28" y="122">your question is ambiguous.</text><text class="t" x="28" y="146">FastAPI · Python · React · LLM</text></svg>
