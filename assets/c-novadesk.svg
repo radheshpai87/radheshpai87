@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 170" width="480" height="170"><style>
-    .bd{fill:none;stroke:#fbbf24;stroke-width:2;stroke-dasharray:2 7;stroke-linecap:round;animation:m 1.2s linear infinite}
-    @keyframes m{to{stroke-dashoffset:-9}}
-    .n{font:700 22px 'JetBrains Mono',ui-monospace,monospace;fill:#f1f3ff}
-    .d{font:400 13.5px 'JetBrains Mono',ui-monospace,monospace;fill:#9aa4ce}
-    .t{font:600 12px 'JetBrains Mono',ui-monospace,monospace;fill:#fbbf24}
-    .dot{fill:#fbbf24;animation:b 1.6s ease-in-out infinite} @keyframes b{50%{opacity:.2}}
-    </style><rect width="480" height="170" rx="14" fill="#0d1020"/><rect class="bd" x="6" y="6" width="468" height="158" rx="10"/><circle class="dot" cx="30" cy="38" r="5"/><text class="n" x="46" y="45">Nova Desk</text><text class="d" x="28" y="78">IT procurement SaaS with hierarchical</text><text class="d" x="28" y="100">RBAC, multi-stage approvals and an</text><text class="d" x="28" y="122">immutable audit trail.</text><text class="t" x="28" y="146">Next.js 15 · Prisma · Postgres · Auth.js</text></svg>
+:root{--fg:#1f2328;--mut:#6e7781;--dim:#d0d7de}
+@media (prefers-color-scheme:dark){:root{--fg:#f0f3f6;--mut:#8b949e;--dim:#30363d}}
+
+    .bd{fill:none;stroke:var(--mut);stroke-width:1.5;stroke-dasharray:1 7;stroke-linecap:round;animation:m 1.6s linear infinite}
+    @keyframes m{to{stroke-dashoffset:-8}}
+    .n{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;font-weight:700;font-size:21px;fill:var(--fg)}
+    .d{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13.5px;fill:var(--mut)}
+    .t{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;font-weight:600;font-size:12px;fill:var(--fg)}</style><rect class="bd" x="6" y="6" width="468" height="158" rx="10"/><text class="n" x="28" y="44">Nova Desk</text><text class="d" x="28" y="76">IT procurement SaaS with hierarchical</text><text class="d" x="28" y="98">RBAC, multi-stage approvals and an</text><text class="d" x="28" y="120">immutable audit trail.</text><text class="t" x="28" y="146">Next.js 15 · Prisma · Postgres · Auth.js</text></svg>
