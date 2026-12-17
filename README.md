@@ -2,7 +2,7 @@
 
 <img src="assets/hero-neofetch-v13.svg" alt="Radhesh Pai" width="100%">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-radz.is--a.dev-24292f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://radz.is-a.dev/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-radhesh.me-24292f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://radhesh.me/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-radheshpai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/radheshpai)
 [![Email](https://img.shields.io/badge/Email-radheshpaiwork@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:radheshpaiwork@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-l1f30fp13-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/l1f30fp13)
